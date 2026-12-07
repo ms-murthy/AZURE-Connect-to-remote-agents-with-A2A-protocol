@@ -180,3 +180,11 @@ To avoid further charges, delete the resource group in the [Azure portal](https:
 ## Acknowledgement
 
 Based on the Microsoft Learn lab *Connect to remote agents with A2A protocol*.
+
+---
+## 👤 Author
+
+**Narasimha Murthy** — AI/ML Engineer: 🔗 [LinkedIn](https://www.linkedin.com/in/mmurthy25) · 💻 [GitHub](https://github.com/ms-murthy)
+ 
+
+⭐ If this project helped you, consider starring the repo!
