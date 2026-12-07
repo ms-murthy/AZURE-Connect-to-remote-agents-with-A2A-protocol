@@ -64,11 +64,15 @@ python/
 2. Select **Create Project** under **Microsoft Foundry Resources**.
 3. Choose your subscription and resource group, then name the project.
 
+![Foundry Toolkit extension](Screenshots/01-foundry-project/01-foundry-project.png)
+
 ### 2. Deploy a model
 
 1. Open the Model Catalog and find **gpt-5**.
 2. Deploy it with the name `gpt-5` and type **Global Standard**.
 3. Right-click the project and select **Copy Project Endpoint**.
+
+![gpt-5 deployment details](Screenshots/02-model-deployment/02-model-deployment.png)
 
 ### 3. Clone the code and set up the environment
 
@@ -87,10 +91,18 @@ PROJECT_ENDPOINT="<your-project-endpoint>"
 MODEL_DEPLOYMENT_NAME="gpt-5"
 ```
 
+![Lab folder in VS Code](Screenshots/03-clone-and-setup/03-clone-and-setup.png)
+
+![Installing Python packages](Screenshots/requirements.txt.png)
+
 ### 4. Create a discoverable agent
 
 1. In `title_agent/agent.py`, create the `AgentsClient`, the title agent, a thread, the user message and the run.
 2. In `title_agent/server.py`, define the agent skills, agent card, executor, request handler and A2A application.
+
+![Title agent client code](Screenshots/04-discoverable-agent/4a-title_agent-agent.py%20.png)
+
+![Title agent skills](Screenshots/04-discoverable-agent/4b-title_agent-server.py.png)
 
 ### 5. Enable messages between the agents
 
@@ -124,6 +136,16 @@ await task_updater.complete(
 )
 ```
 
+![Retrieve the remote agent client](Screenshots/05-agent-messaging/5a-Retrieve%20the%20remote%20agent%E2%80%99s%20A2A%20client.png)
+
+![Construct the payload](Screenshots/05-agent-messaging/5b-Construct%20the%20payload%20to%20send%20to%20the%20remote%20agent.png)
+
+![Wrap in SendMessageRequest](Screenshots/05-agent-messaging/5c-SendMessageRequest%20object%20.png)
+
+![Send the message](Screenshots/05-agent-messaging/5d-Send%20the%20message%20to%20the%20remote%20agent%20client%20.png)
+
+![Completed send_message method](Screenshots/05-agent-messaging/discover-send%20messages%20to%20title%20agent.png)
+
 ### 6. Run and test
 
 ```powershell
@@ -139,21 +161,19 @@ Create a title and outline for an article about React programming.
 
 Enter `quit` to stop the servers, then `deactivate` to leave the virtual environment.
 
+![Servers started](Screenshots/06-test-application/06a-test-application.png)
+
+![Agent response, part 1](Screenshots/06-test-application/06d-prompt-output-1.png)
+
+![Agent response, part 2](Screenshots/06-test-application/06e-prompt-output-2.png)
+
+![Agent response, part 3](Screenshots/06-test-application/06f-prompt-output-3.png)
+
+![Exiting the program](Screenshots/06-test-application/06g-exiting-program.png)
+
 ### 7. Clean up
 
 To avoid further charges, delete the resource group in the [Azure portal](https://portal.azure.com).
-
-## Screenshots
-
-| Step | Folder |
-|---|---|
-| 1. Foundry project | [Screenshots/01-foundry-project](Screenshots/01-foundry-project) |
-| 2. Model deployment | [Screenshots/02-model-deployment](Screenshots/02-model-deployment) |
-| 3. Clone and setup | [Screenshots/03-clone-and-setup](Screenshots/03-clone-and-setup) |
-| 4. Discoverable agent | [Screenshots/04-discoverable-agent](Screenshots/04-discoverable-agent) |
-| 5. Agent messaging | [Screenshots/05-agent-messaging](Screenshots/05-agent-messaging) |
-| 6. Test the application | [Screenshots/06-test-application](Screenshots/06-test-application) |
-| 7. Clean up | [Screenshots/07-cleanup](Screenshots/07-cleanup) |
 
 ## Acknowledgement
 
