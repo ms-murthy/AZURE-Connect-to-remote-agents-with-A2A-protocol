@@ -175,6 +175,8 @@ Enter `quit` to stop the servers, then `deactivate` to leave the virtual environ
 
 To avoid further charges, delete the resource group in the [Azure portal](https://portal.azure.com).
 
+![Clean up](Screenshots/07-cleanup/07-delete-resource-group.png)
+
 ## Acknowledgement
 
 Based on the Microsoft Learn lab *Connect to remote agents with A2A protocol*.
